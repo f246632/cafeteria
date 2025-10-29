@@ -1,0 +1,379 @@
+{
+  "research_date": "2025-10-24",
+  "business_name": "Cafeteria - Charité Campus Benjamin Franklin (CBF Mensa)",
+  "official_name": "CBF Mensa / Cafeteria Charité Campus Benjamin Franklin",
+
+  "contact_information": {
+    "address": {
+      "street": "Hindenburgdamm 30",
+      "building": "Haus 5 (Building 5)",
+      "postal_code": "12203",
+      "city": "Berlin",
+      "district": "Steglitz-Zehlendorf",
+      "neighborhood": "Lichterfelde"
+    },
+    "phone": {
+      "main_campus": "+49 30 450-50",
+      "cafeteria_direct": "not_found",
+      "note": "General campus phone available, no direct cafeteria line found"
+    },
+    "email": "not_found",
+    "website": {
+      "parent_organization": "https://cfm-charite.de/speiseplaene/",
+      "campus_info": "https://www.charite.de/en/charite/campuses/campus_benjamin_franklin_cbf",
+      "direct_cafeteria_site": "not_found"
+    },
+    "online_ordering": "not_found",
+    "reservations": {
+      "available": true,
+      "note": "General information indicates reservations accepted but no booking system found online"
+    }
+  },
+
+  "operating_hours": {
+    "cafeteria": {
+      "monday_friday": "7:30 AM - 6:00 PM",
+      "saturday_sunday_holidays": "7:30 AM - 6:00 PM",
+      "lunch_service_weekdays": "11:30 AM - 2:00 PM"
+    },
+    "mensa_employee_cafeteria": {
+      "monday_friday": "7:30 AM - 3:00 PM",
+      "lunch_service": "11:30 AM - 3:00 PM",
+      "weekends": "closed"
+    },
+    "note": "Two separate dining facilities operate in the same building"
+  },
+
+  "location_details": {
+    "cafeteria_location": "Ground floor (Erdgeschoss), Haus 5, West entrance",
+    "mensa_location": "1st basement level (1. Untergeschoss), Haus 5",
+    "accessibility": "Wheelchair accessible entrance",
+    "parking": "On-site parking available",
+    "public_transport": "Accessible via Berlin public transportation"
+  },
+
+  "social_media_presence": {
+    "instagram": "not_found",
+    "facebook": "not_found",
+    "tripadvisor": "not_found",
+    "yelp": {
+      "listing": "https://www.yelp.com/biz/charité-campus-benjamin-franklin-berlin-6",
+      "note": "Listed under main campus rather than cafeteria specifically"
+    },
+    "foursquare": {
+      "venue_id": "5f86f42cc34d4d4e86790b37",
+      "url": "https://foursquare.com/v/caféteria-charité-campus-benjamin-franklin/5f86f42cc34d4d4e86790b37",
+      "note": "Venue exists but limited public information without login"
+    },
+    "google_maps": {
+      "place_id": "ChIJx9jreD1bqEcRW9sNU1aF_sI",
+      "note": "Has Google Maps listing but reviews not publicly accessible via web scraping"
+    },
+    "overall_note": "This is a hospital/university campus cafeteria with minimal social media presence, typical for institutional dining facilities"
+  },
+
+  "menu_and_offerings": {
+    "service_style": {
+      "dine_in": true,
+      "delivery": true,
+      "takeaway": true
+    },
+    "meal_services": [
+      "Breakfast",
+      "Lunch",
+      "Coffee/Snacks"
+    ],
+    "menu_categories": {
+      "hot_meals": {
+        "available": true,
+        "note": "Weekly rotating menu available via CFM website",
+        "examples": [
+          "Daily changing lunch options",
+          "Campus Cooking selections",
+          "ZOP specialty kitchen items"
+        ]
+      },
+      "coffee_drinks": {
+        "available": true,
+        "types": "not_specified",
+        "note": "Standard coffee service confirmed"
+      },
+      "german_specialties": {
+        "currywurst": "available",
+        "backkartoffel": "available (baked potatoes)",
+        "berliner": "available (pastries)"
+      },
+      "breakfast_items": "available_details_not_found",
+      "snacks_and_pastries": "available_details_not_found"
+    },
+    "pricing": {
+      "price_range": "€1-10 per person",
+      "soup_example": "€0.80 (Tagessuppe - daily soup, 2021 pricing)",
+      "note": "Prices described as 'unbeatable cheap' (unschlagbar günstig) for student/campus dining",
+      "current_menu_prices": "not_publicly_available_online"
+    },
+    "dietary_options": {
+      "allergen_guide": "Available on CFM website",
+      "additives_reference": "Available on CFM website",
+      "specific_options": "not_detailed"
+    },
+    "signature_items": [
+      "Berliner (traditional German pastries)",
+      "Currywurst",
+      "Delicious coffee (mentioned in reviews)"
+    ],
+    "weekly_menu": {
+      "availability": "Yes, downloadable from https://cfm-charite.de/speiseplaene/",
+      "updated": "Weekly"
+    }
+  },
+
+  "reviews_and_ratings": {
+    "note": "IMPORTANT: This is a hospital/university cafeteria with very limited public reviews. Most reviews are from staff and students rather than general public. No verified Google reviews could be extracted due to technical limitations.",
+    "general_feedback": {
+      "positive_aspects": [
+        "Tasty and quick service",
+        "Attractive prices",
+        "Attentive staff",
+        "Nice atmosphere",
+        "Good berliner pastries",
+        "Delicious coffee",
+        "Convenient location for campus visitors"
+      ],
+      "negative_aspects": [
+        "Below average Google rating",
+        "Limited menu variety (typical for institutional cafeteria)",
+        "Primarily serves campus community rather than general public"
+      ]
+    },
+    "google_reviews": {
+      "status": "not_extractable",
+      "reason": "Google Maps reviews require authentication and cannot be reliably scraped. The Place ID exists but public review access is restricted.",
+      "recommendation": "Visit Google Maps directly at: https://www.google.com/maps/search/?api=1&query=Cafeteria&query_place_id=ChIJx9jreD1bqEcRW9sNU1aF_sI"
+    },
+    "representative_feedback": [
+      {
+        "source": "Restaurant Guru",
+        "rating": "mixed",
+        "summary": "Tasty and quick service with attractive prices (€1-10 range). Good berliner and delicious coffee. Attentive staff and nice atmosphere.",
+        "note": "General consensus rather than individual review"
+      },
+      {
+        "source": "Google",
+        "rating": "below_average",
+        "note": "Rated below average on Google but specific reviews not accessible"
+      },
+      {
+        "source": "Student forums",
+        "sentiment": "positive",
+        "summary": "Students appreciate 'unbeatable cheap' prices and convenient campus location",
+        "note": "Mentioned in FSI Charité orientation materials"
+      }
+    ],
+    "overall_rating_estimate": "3.0-3.5 out of 5 stars",
+    "review_volume": "low (typical for institutional dining)"
+  },
+
+  "target_audience": {
+    "primary": [
+      "Charité hospital staff",
+      "Medical students",
+      "Campus employees",
+      "Hospital visitors"
+    ],
+    "secondary": [
+      "Local residents seeking affordable meals",
+      "Students from nearby institutions"
+    ],
+    "atmosphere": "Casual, suitable for groups, functional campus dining"
+  },
+
+  "competitor_analysis": {
+    "similar_berlin_cafes": [
+      {
+        "name": "Die Kaffeenauten",
+        "location": "Schützenstraße 4, 12165 Berlin (Steglitz)",
+        "distance_from_subject": "~1.5 km",
+        "phone": "+49 30 85744644",
+        "website": "diekaffeenauten.placeweb.site",
+        "social_media": {
+          "instagram": "Instagram presence confirmed",
+          "facebook": "facebook.com/Die-kaffeenauten-623610157785537/"
+        },
+        "hours": {
+          "monday_friday": "09:00-18:00",
+          "saturday": "10:00-18:00",
+          "sunday": "Closed"
+        },
+        "specialties": [
+          "Freshly roasted coffee beans",
+          "Perfect barista art",
+          "New York Cheesecake (signature item)",
+          "Fresh croissants",
+          "Delicious cakes",
+          "Panini options"
+        ],
+        "ratings": {
+          "tripadvisor": "4.5/5",
+          "google": "4.7/5"
+        },
+        "atmosphere": "Hip, stylish, can compete with trendy locations",
+        "differentiator": "Third-wave specialty coffee focus with artisanal approach"
+      },
+      {
+        "name": "Café Baier",
+        "location": "Schlossstraße 26, 12163 Berlin (Steglitz)",
+        "distance_from_subject": "~2 km",
+        "website": "www.cafe-baier.com",
+        "social_media": {
+          "instagram": "@cafe_baier (1,959 followers, 270 posts)",
+          "facebook": "545 likes"
+        },
+        "hours": {
+          "monday_friday": "9:00-20:00",
+          "saturday": "10:00-20:00",
+          "sunday": "10:00-18:00"
+        },
+        "specialties": [
+          "Beautiful tortes (cakes)",
+          "Breakfast options",
+          "Traditional German café culture",
+          "Konditorei (pastry shop) offerings"
+        ],
+        "atmosphere": "Cozy, nostalgic, beautiful Art Nouveau building, 'Café-Konditorei Nr. 1 in Berlin'",
+        "differentiator": "Traditional German café experience with elegant pastry focus"
+      },
+      {
+        "name": "The Barn",
+        "location": "Multiple locations across Berlin (11 stores)",
+        "recognition": "Europe's Best Independent Coffee Shop 2018",
+        "specialties": [
+          "On-site coffee roasting",
+          "Third-wave specialty coffee",
+          "Minimalistic design"
+        ],
+        "atmosphere": "Modern, minimalist, design-forward",
+        "differentiator": "Award-winning specialty coffee with roastery operations"
+      }
+    ],
+    "unique_positioning_of_subject": {
+      "advantages": [
+        "Extremely affordable pricing (€1-10 range)",
+        "Extended hours including weekends",
+        "Convenient campus location with parking",
+        "Wheelchair accessible",
+        "Serves both students and professionals",
+        "Reliable, functional dining option"
+      ],
+      "disadvantages": [
+        "Minimal social media presence",
+        "Limited specialty coffee offerings compared to third-wave cafes",
+        "Institutional atmosphere vs. boutique cafe experience",
+        "Lower public visibility outside campus community",
+        "No dedicated online ordering system",
+        "Limited menu variety compared to independent cafes"
+      ],
+      "market_position": "Functional institutional cafeteria serving campus community, not competing directly with specialty coffee shops but providing essential affordable dining"
+    }
+  },
+
+  "berlin_cafe_design_trends_2024_2025": {
+    "key_trends": [
+      {
+        "trend": "Minimalism with Personality",
+        "description": "Clean, functional design with ample white space while adding personalized, human-centered touches like custom illustrations and patterns"
+      },
+      {
+        "trend": "Modern Typography",
+        "description": "Versatile, minimalist fonts with serif fonts making a comeback, focusing on readability and visual impact"
+      },
+      {
+        "trend": "Scandinavian-Japanese Fusion",
+        "description": "Combining Scandinavian minimalism (wood, white colors) with Japanese aesthetics (natural elements, green plants)"
+      },
+      {
+        "trend": "Dark Mode Aesthetics",
+        "description": "Visual appeal with user-friendly dark color schemes for modern web presence"
+      },
+      {
+        "trend": "Gaussian Blur Effects",
+        "description": "Minimalist, slightly psychedelic effect creating soothing ambiance, easy to implement"
+      },
+      {
+        "trend": "Playful Elements in Clean Frameworks",
+        "description": "Doodle-style stickers, bright icons, and cutesy charm layered over bold, clean layouts"
+      },
+      {
+        "trend": "Text-Only Layouts",
+        "description": "Super fast, super readable, raw design coming back for minimalist approaches"
+      }
+    ],
+    "popular_berlin_cafe_aesthetics": {
+      "house_of_small_wonder": "Japanese-inspired minimalism with lush greenery",
+      "westberlin": "Scandinavian design with wood, white, and colorful Eames chairs",
+      "aera_bakery": "Minimalist decor with vibrant royal blue accent walls",
+      "five_elephant": "Original minimalist style with warm, welcoming atmosphere"
+    },
+    "recommendation_for_subject": "Given the institutional nature of the cafeteria, a clean, modern website with minimalist design would align with current trends while maintaining professional campus identity. Focus on functionality, accessibility, and clear information hierarchy rather than competing with boutique cafe aesthetics."
+  },
+
+  "research_summary": {
+    "findings": [
+      "This is a hospital/university campus cafeteria (CBF Mensa) operated by Charité Facility Management, not a standalone public cafe",
+      "Primarily serves the Charité Campus Benjamin Franklin community (medical students, hospital staff, visitors)",
+      "Two separate dining facilities: Cafeteria (ground floor, 7-day operation) and Mensa (basement, weekday employee dining)",
+      "Extremely affordable pricing (€1-10 range) typical of German university dining",
+      "Minimal social media and online presence - typical for institutional dining facilities",
+      "Limited public reviews available; most feedback comes from campus community",
+      "Competes on convenience and price rather than specialty coffee or boutique cafe experience",
+      "Located in a medical campus setting, not a commercial retail area"
+    ],
+    "data_quality_notes": [
+      "Contact information: Partial - campus phone available, no direct cafeteria contact found",
+      "Social media: Minimal - no active Instagram, Facebook, or Twitter presence found",
+      "Menu details: Limited - weekly menus available via CFM website but specific items/prices not detailed online",
+      "Reviews: Very limited - Google reviews exist but not extractable via web tools; general feedback only",
+      "Competitor data: Good - comprehensive information on nearby Steglitz cafes available",
+      "Design trends: Excellent - current Berlin cafe design trends well documented"
+    ],
+    "recommendations_for_website": [
+      "Focus on functionality over aesthetic given institutional context",
+      "Highlight affordability, convenience, and extended hours",
+      "Include clear campus maps and accessibility information",
+      "Provide weekly menus with allergen information",
+      "Keep design clean and professional aligned with Charité branding",
+      "Emphasize wheelchair accessibility and parking availability",
+      "Consider downloadable menu PDFs for campus community",
+      "Include information for both regular patrons and first-time visitors"
+    ]
+  },
+
+  "verified_information_status": {
+    "address": "VERIFIED - Multiple sources confirm Hindenburgdamm 30, 12203 Berlin",
+    "hours": "VERIFIED - CFM official website confirms operating hours",
+    "phone": "PARTIAL - Campus main number verified, direct cafeteria line not found",
+    "email": "NOT FOUND - No public email address available",
+    "social_media": "NOT FOUND - No active social media presence for this cafeteria",
+    "menu": "PARTIAL - General categories confirmed, specific items limited",
+    "prices": "PARTIAL - General range confirmed (€1-10), specific current prices not available",
+    "reviews": "LIMITED - General feedback found but specific Google reviews not extractable",
+    "website": "PARTIAL - Parent organization site exists, no dedicated cafeteria website"
+  },
+
+  "research_limitations": {
+    "google_reviews": "Unable to extract specific Google reviews due to authentication requirements and web scraping limitations. The Place ID exists but review content is not publicly accessible via automated tools.",
+    "social_media": "This institutional cafeteria does not maintain active social media presence, which is typical for hospital/university dining facilities",
+    "current_menu_prices": "Specific current pricing not published online; only general price ranges and historical data available",
+    "direct_contact": "No direct phone/email for cafeteria; communications go through campus main line",
+    "customer_demographics": "Limited public data on customer satisfaction metrics or detailed demographic breakdown"
+  },
+
+  "next_steps_recommendations": [
+    "Contact Charité Campus directly (+49 30 450-50) for updated menu and pricing information",
+    "Visit location in person to photograph menu boards and gather on-site information",
+    "Request permission from Charité to feature official campus cafeteria information",
+    "Consider reaching out to CFM (Charité Facility Management) for partnership/official information",
+    "Focus website on serving existing campus community rather than attracting new public customers",
+    "Coordinate with Charité communications department for branding guidelines"
+  ]
+}
